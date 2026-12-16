@@ -17,10 +17,10 @@ updates:
       - dependency-type: "all"
     
     # Dependabot checks for new versions of github actions,
-    # then creates pull requests to update any outdated actions
+    # then creates pull requests to dev branch to update any outdated actions
   - package-ecosystem: "github-actions"
     directory: "/"
-    target-branch: "master"
+    target-branch: "dev"
     schedule:
       interval: "weekly"
     labels:

@@ -29,7 +29,7 @@ _You can download msh from [gekware](https://msh.gekware.net/) or [compile the d
 
 -----
 ### PROGRAM COMPILATION:
-This version was successfully compiled in go version 1.24  
+This version was successfully compiled in go version 1.26  
 Compilation procedure:
 ```command
 git clone https://github.com/gekware/minecraft-server-hibernation.git  
